@@ -41,7 +41,7 @@ The dataset is loaded directly through the `seaborn` Python library, so no Kaggl
 
 Use this notebook if you want to follow along during the workshop.
 
-[Open Student Starter Notebook in Colab](https://colab.research.google.com/github/YOUR_USERNAME/ml-pipeline-workshop/blob/main/notebooks/01_student_starter.ipynb)
+[Open Student Starter Notebook in Colab](https://colab.research.google.com/github/trulyness/ml-pipeline-workshop/blob/main/notebooks/01_student_starter.ipynb)
 
 ### 2. Completed Solution Notebook
 
@@ -54,7 +54,7 @@ For most students, opening the notebooks in Google Colab is the easiest option.
 You can also run the notebooks locally if you already have Python and Jupyter installed:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ml-pipeline-workshop.git
+git clone https://github.com/trulyness/ml-pipeline-workshop.git
 cd ml-pipeline-workshop
 pip install -r requirements.txt
 jupyter notebook
