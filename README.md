@@ -47,6 +47,8 @@ Use this notebook if you want to follow along during the workshop.
 
 Use this notebook after the workshop to review the full solution.
 
+[Open Completed Solution Notebook in Colab](https://colab.research.google.com/github/trulyness/ml-pipeline-workshop/blob/main/notebooks/02_completed_solution.ipynb)
+
 ## Running Locally
 
 For most students, opening the notebooks in Google Colab is the easiest option.
